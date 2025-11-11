@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MIPT_praktikos_darbas_4</string>
+    <string name="menu_create">Create note</string>
+    <string name="menu_delete">Delete note</string>
+    <string name="storage_title">Storage:</string>
+    <string name="storage_prefs">SharedPreferences</string>
+    <string name="storage_file">Internal file</string>
+    <string name="hint_name">Note name</string>
+    <string name="hint_content">Note content</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+    <string name="msg_saved">Saved</string>
+    <string name="msg_deleted">Deleted</string>
+    <string name="msg_empty_name">Name cannot be empty</string>
+    <string name="msg_empty_content">Content cannot be empty</string>
+    <string name="msg_not_found">Nothing to delete</string>
+</resources>
